@@ -122,6 +122,12 @@ licenses/             第三方资料许可副本
 docs/                 使用说明、数据说明与截图
 ```
 
+## 支持作者 / Support the author
+
+- 作者还做了一套《对外汉语备课包 HSK1–4 教师版》（22 节 / 101 页 PDF + 可编辑 Markdown），面向 Preply、italki 和线下课堂的中文老师，在爱发电上架：<https://afdian.com/a/abothanyu>
+- 喜欢单词树的话，也欢迎在爱发电支持作者：<https://afdian.com/a/abothanyu>
+- English: The author also makes HSK 1–4 Chinese-teaching lesson packs for tutors — support / get them on Afdian: <https://afdian.com/a/abothanyu>
+
 ## 数据与许可证
 
 原创程序代码使用 [MIT License](LICENSE)。第三方词典、词语关系、例句、词史与高频词表保留各自来源、署名和许可证，**不因本仓库的代码许可而变成 MIT 数据**。详细清单和修改说明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 与 [数据说明](docs/DATA.md)。
